@@ -90,6 +90,13 @@
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
 
+### Non-Functional Requirements (MANDATORY)
+
+- **NFR-001 (Code Quality)**: All code changes for this feature MUST specify the linters, formatters, and static analysis checks that will validate the change in CI.
+- **NFR-002 (Testing Standards)**: The spec MUST list required tests (unit/integration/contract/e2e) and the minimal acceptance test evidence. Tests for new logic MUST be present in the same PR.
+- **NFR-003 (User Experience Consistency)**: The spec MUST indicate whether new UI reuses existing components or design tokens and include accessibility acceptance criteria when applicable.
+- **NFR-004 (Performance Requirements)**: The spec MUST include measurable performance goals (e.g., latency p95, throughput, memory usage, render time) and a plan for how they will be measured and validated.
+
 *Example of marking unclear requirements:*
 
 - **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
@@ -113,3 +120,9 @@
 - **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
 - **SC-003**: [User satisfaction metric, e.g., "90% of users successfully complete primary task on first attempt"]
 - **SC-004**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+
+### Constitution Alignment (MANDATORY)
+
+- Each success criterion MUST reference which constitution principle it satisfies (Code Quality, Testing Standards,
+  User Experience Consistency, Performance Requirements). This mapping will be used by planning and CI to enforce
+  the corresponding gates.

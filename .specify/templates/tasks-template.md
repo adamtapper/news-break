@@ -52,6 +52,10 @@ description: "Task list template for feature implementation"
 - [ ] T002 Initialize [language] project with [framework] dependencies
 - [ ] T003 [P] Configure linting and formatting tools
 
+Note: Tasks MUST include constitution-driven items such as configuring linters/static analysis (Code Quality),
+test scaffolding for unit/integration/contract tests (Testing Standards), component library updates for UX consistency,
+and performance test harnesses where applicable (Performance Requirements).
+
 ---
 
 ## Phase 2: Foundational (Blocking Prerequisites)

@@ -31,7 +31,15 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+Gates determined based on constitution file. The plan MUST explicitly state how the feature
+complies with the constitution principles: `Code Quality`, `Testing Standards`, `User Experience Consistency`,
+and `Performance Requirements`. At minimum, the plan MUST include:
+- Linting and static analysis tools used and validation steps (Code Quality).
+- Test strategy mapping to unit/integration/contract/e2e tests and CI requirements (Testing Standards).
+- UX acceptance criteria or component reuse notes (User Experience Consistency).
+- Performance goals and measurement approach (Performance Requirements).
+
+If any gate cannot be satisfied before Phase 0, the plan MUST list mitigations and the timeline for closure.
 
 ## Project Structure
 
